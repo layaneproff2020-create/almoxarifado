@@ -139,5 +139,5 @@ LANGUAGE_CODE = 'pt-br'
 import os
 TEMPLATES[0]['DIRS'] = [os.path.join(BASE_DIR, 'templates')]
 
-LOGIN_REDIRECT_URL = '/'
+LOGIN_REDIRECT_URL = '/catalogo/'
 LOGOUT_REDIRECT_URL = '/'

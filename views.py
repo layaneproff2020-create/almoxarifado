@@ -9,6 +9,8 @@ from .decorators import gerente_required
 from .forms import (
     MaterialForm, EntradaForm, SolicitacaoForm, SolicitanteForm, RecusarForm
 )
+from django.contrib.auth.views import LoginView
+from django.urls import reverse_lazy
 
 @login_required
 def catalogo(request):
@@ -39,6 +41,11 @@ def meus_pedidos(request):
         solicitante=request.user
     ).select_related('material', 'setor', 'decidido_por').order_by('-data_solicitacao')
     return render(request, 'estoque/meus_pedidos.html', {'pedidos': pedidos})
+
+class CustomLoginView(LoginView):
+    template_name = 'estoque/login.html'
+    redirect_authenticated_user = True
+    success_url = reverse_lazy('catalogo')
 
 @gerente_required
 def lista_materiais(request):

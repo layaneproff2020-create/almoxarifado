@@ -10,25 +10,7 @@ Sistema web de gerenciamento de almoxarifado desenvolvido com **Django** para o 
 
 ---
 
-## 📋 Sumário
 
-- [Sobre o projeto](#-sobre-o-projeto)
-- [Funcionalidades](#-funcionalidades)
-- [Arquitetura](#-arquitetura)
-- [Tecnologias](#-tecnologias)
-- [Estrutura do projeto](#-estrutura-do-projeto)
-- [Modelos de dados](#-modelos-de-dados)
-- [Fluxo de autenticação](#-fluxo-de-autenticação)
-- [Como rodar localmente](#-como-rodar-localmente)
-- [Variáveis de ambiente](#-variáveis-de-ambiente)
-- [Deploy no Render](#-deploy-no-render)
-- [Segurança](#-segurança)
-- [Limitações do plano gratuito](#-limitações-do-plano-gratuito)
-- [Melhorias futuras](#-melhorias-futuras)
-- [Autores](#-autores)
-- [Licença](#-licença)
-
----
 
 ## 🎯 Sobre o projeto
 
